@@ -10,10 +10,10 @@
 - [x] Initial Commit
 
 ## Phase 2
-- [ ] Register
-- [ ] Login
-- [ ] JWT
-- [ ] Protected Routes
+- [x] Register
+- [x] Login
+- [x] JWT
+- [x] Protected Routes
 
 ## Phase 3
 - [ ] Navbar
